@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #deecf5;
+    color: #0f0f0f;
+    padding: 0;
+}
+
+.dark {
+    background-color: #1e1e1e;
+    color: #f0f0f0;
+}
+
+.dark .container {
+    background-color: #2c2c2c;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* background shadow */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #f8f7f7;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.balance-card {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+/* background shadow tabel kecil di atas */
+.balance-card {
+    background: #77d9e6;
+    color: #242425;
+    padding: 15px 5px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+input,
+select,
+button {
+    padding: 10px;
+    border: 1px solid #b7dbe9;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* warna untuk button untuk menambah transaksi baru */
+button {
+    background-color: #74c8e9;
+    cursor: pointer;
+    transition: backgrssound-color 0.3s ease;
+}
+
+/* button ketika di klik */
+button:hover {
+    background-color: #2f81c0;
+}
+
+.transaction-section {
+    margin-top: 20px;
+}
+
+.transaction-section ul {
+    list-style-type: none;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+.transaction-section li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.list-item {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+
+button.delete-btn {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.fx-row {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.fx-row>div {
+    flex: 1;
+}
+
+#chartSection {
+    padding: 24px;
+    text-align: center;
+}
+
+.transaction-section {
+    text-align: center;
+}
