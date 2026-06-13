@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense & Budget Visualizer</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body class="dark">
+    <div id="theme-toggler">Theme</div>
+    <div class="container">
+      <h1>Expense & Budget Visualizer</h1>
+      <div class="balance-card">
+        <h4>Total Pengeluaran</h4>
+        <h5 id="totalBalance">Rp 0</h5>
+      </div>
+
+      <!-- untuk memasukan data from user -->
+      <form id="expenseForm">
+        <input type="text" id="expenseName" placeholder="Nama Item" required />
+        <br />
+        <input type="number" id="expenseAmount" placeholder="Harga" required />
+        <br />
+        <select id="expenseCategory" required>
+          <option value="">Pilih Kategori</option>
+          <option value="Makanan">Makanan</option>
+          <option value="Transportasi">Transportasi</option>
+          <option value="Hiburan">Hiburan</option>
+          <option value="Lainnya">Lainnya</option>
+        </select>
+        <br />
+        <button type="submit">Tambah Transaksi</button>
+      </form>
+
+      <div class="fx-row">
+        <div class="transaction-section">
+          <h3>Riwayat Pengeluaran</h3>
+          <ul id="transactionList"></ul>
+        </div>
+
+        <div id="chartSection">
+          <h3>Riwayat Pengeluaran</h3>
+          <canvas id="expenseChart"></canvas>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+    <!-- <script src="belajar.js"></script> -->
+  </body>
+</html>
